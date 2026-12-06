@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in North Seattle](https://www.northseattledispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [North Seattle road closures this week](https://www.northseattledispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in North Seattle this weekend](https://www.northseattledispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in North Seattle](https://www.northseattledispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [North Seattle news](https://www.northseattledispatch.com/news/): every story, newest first
 - [Reader asked](https://www.northseattledispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.northseattledispatch.com/standards/): publisher, sources, sponsors, corrections
